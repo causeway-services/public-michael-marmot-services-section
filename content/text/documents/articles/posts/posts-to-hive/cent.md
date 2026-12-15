@@ -1,3 +1,10 @@
+---
+title: CENT
+aliases:
+  - CPUD
+type: note
+---
 
-# CPUD
+## CPUD
+
 10th

@@ -1,3 +1,7 @@
+---
+title: Strategizing My Hive Posting Schedule
+type: post
+---
 
 Recently, I came across a fascinating analysis by @dalz that broke down Hive’s [posting and curation activity patterns](https://peakd.com/hive-133987/@dalz/when-do-hivers-post-and-vote-the-most-or-dec-2024) for December 2024. It’s no secret that timing matters on Hive—choosing when to post can significantly impact how much engagement and visibility your content receives. This analysis inspired me to rethink my approach and refine my posting schedule to better align with the platform’s rhythms.
 

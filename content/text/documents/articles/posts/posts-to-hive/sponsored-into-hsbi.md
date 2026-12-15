@@ -1,3 +1,8 @@
+---
+title: Sponsored into HSBI!
+type: post
+---
+
 Is HSBI a good delegate for HP for active content creators? It has good direct yields, boosts posts, and builds author reputation.
 ## Sponsored into HSBI!
 
@@ -92,7 +97,7 @@ HSBI provides that directly, potentially securing more engagement that can build
 
 That makes HSBI an attractive place to delegate HP. I'll be testing out the service's real-world results myself, and recommend other content creators who have "extra" HP consider the product itself.
 
- https://img.inleo.io/DQmPSet1vFJcdxjsy8hrxNaKt5S9gHoFWsG2zR6f65TV3pb/hsbi.webp 
+ https://img.inleo.io/DQmPSet1vFJcdxjsy8hrxNaKt5S9gHoFWsG2zR6f65TV3pb/hsbi.webp
 
 
 ## Support This Content
