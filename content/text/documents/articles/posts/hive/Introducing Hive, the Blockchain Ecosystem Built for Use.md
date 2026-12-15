@@ -1,9 +1,11 @@
 ---
 aliases:
-  - "**What is Hive?**"
+  - '**What is Hive?**'
   - Introducing Hive, The Blockchain Ecosystem Built For Use
   - Introducing hive the blockchain ecosystem built for use
+date-created: 2026-03-04 00:00:00
 ---
+
 If you’ve held Bitcoin, you already know the basics of cryptocurrency—digital tokens, wallets, and transactions. Maybe you bought BTC as a speculative investment, thinking of its long-term potential as “digital gold.” But have you ever wondered what else blockchain technology can do?
 
 Enter **Hive**, a blockchain ecosystem where your actions—posting, commenting, voting, or even gaming—can earn you rewards. Hive is fast, feeless, and built for active participation. It’s a place where you don’t just hold tokens; you **use** them to create, connect, and thrive.
