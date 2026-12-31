@@ -70,17 +70,12 @@ $1 of HSBI is $1 of HIVE, since 1 HSBI unit is 1 HIVE.
 HIVE is $0.33, so $1 of HSBI is 3 HIVE.
 So you invest 3 HIVE and get a daily upvote reward of $0.003
 Or, 1 HIVE is $0.001 in upvotes a day
-Half of that goes to curators, so 1 HIVE is $0.0005 in author rewards a day
-Over a year, that's $0.1825
-At $0.33/HIVE, and $0.1825 in annual author income for each HIVE sold for HSBI, that's 55.3%
+Half of that goes to curators, so 1 HIVE is $0.0005 in author rewards a day Over a year, that's $0.1825 At $0.33/HIVE, and $0.1825 in annual author income for each HIVE sold for HSBI, that's 55.3%
 
-Delegated Hive Power leases HSBI units for 200% their purchase price
-AKA 2 HIVE for 1 HSBI
+Delegated Hive Power leases HSBI units for 200% their purchase price AKA 2 HIVE for 1 HSBI
 So, $1 of HSBI is 6 HIVE.
 Or, 1 HIVE is $0.0005 in upvotes a day
-Half that goes to curators, so 1 HIVE is $0.00025 in author rewards a day
-Over a year, that's $0.09125
-At $0.33/HIVE, and $0.09215 in annual author income for each HIVE *delegated* to HSBI, that's 27.65%
+Half that goes to curators, so 1 HIVE is $0.00025 in author rewards a day Over a year, that's $0.09125 At $0.33/HIVE, and $0.09215 in annual author income for each HIVE *delegated* to HSBI, that's 27.65%
 
 ## HSBI's Secondary Effects
 
